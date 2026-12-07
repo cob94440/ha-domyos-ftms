@@ -1,0 +1,27 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "bluetooth_confirm": {
+        "title": "Configurer la machine Domyos FTMS",
+        "description": "Machine Bluetooth FTMS détectée à l'adresse `{address}`.",
+        "data": {
+          "name": "Nom de l'équipement",
+          "machine_type": "Type d'équipement"
+        }
+      },
+      "user": {
+        "title": "Ajouter une machine Domyos FTMS",
+        "description": "Allumez votre machine Domyos pour pré-remplir son adresse BLE, ou saisissez son adresse MAC manuellement.",
+        "data": {
+          "address": "Adresse MAC Bluetooth",
+          "name": "Nom de l'équipement",
+          "machine_type": "Type d'équipement"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Cette machine est déjà configurée."
+    }
+  }
+}

@@ -1,0 +1,77 @@
+start_workout:
+  name: Démarrer une séance Domyos
+  description: Lance une séance structurée (temps) ou un parcours virtuel (distance) sur une machine Domyos FTMS.
+  fields:
+    workout_id:
+      name: ID de la séance
+      required: true
+      selector:
+        text:
+    intensity_pct:
+      name: Intensité (%)
+      default: 100
+      selector:
+        number:
+          min: 50
+          max: 150
+          step: 5
+          unit_of_measurement: "%"
+    simulate:
+      name: Mode démo (sans machine BLE)
+      required: false
+      selector:
+        boolean:
+
+pause_workout:
+  name: Mettre la séance en pause
+  description: Met en pause la séance Domyos en cours et la machine FTMS associée.
+
+resume_workout:
+  name: Reprendre la séance
+  description: Reprend la séance Domyos en pause.
+
+stop_workout:
+  name: Arrêter la séance
+  description: Arrête la séance Domyos en cours et remet l'inclinaison à 0 %.
+
+skip_segment:
+  name: Passer au bloc suivant
+  description: Passe immédiatement au palier ou tronçon suivant de la séance.
+
+prev_segment:
+  name: Revenir au bloc précédent
+  description: Revient au palier ou tronçon précédent de la séance.
+
+set_intensity:
+  name: Ajuster l'intensité globale
+  description: Modifie le multiplicateur d'intensité en direct (50 % à 150 %).
+  fields:
+    intensity_pct:
+      name: Intensité (%)
+      required: true
+      selector:
+        number:
+          min: 50
+          max: 150
+          step: 5
+          unit_of_measurement: "%"
+
+save_workout:
+  name: Enregistrer une séance personnalisée
+  description: Crée ou met à jour une séance personnalisée (temps ou distance).
+  fields:
+    workout:
+      name: Définition JSON de la séance
+      required: true
+      selector:
+        object:
+
+delete_workout:
+  name: Supprimer une séance personnalisée
+  description: Supprime une séance personnalisée par son ID.
+  fields:
+    workout_id:
+      name: ID de la séance
+      required: true
+      selector:
+        text:
