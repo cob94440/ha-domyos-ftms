@@ -12,7 +12,12 @@ Intégration custom Bluetooth Low Energy (FTMS `0x1826`) conçue pour les équip
   - **500B** : Résistance cible, Démarrer / Pause / Arrêter.
 - **Switch `Pause BLE`** : déconnecte immédiatement la machine et suspend la reconnexion automatique pour libérer le Bluetooth (ex. Kinomap / Zwift).
 
-## Installation (quand tu seras prêt)
-1. Copier le dossier `custom_components/domyos_ftms` dans `/config/custom_components/domyos_ftms`.
-2. Redémarrer Home Assistant.
-3. Allumer chaque machine (**EB900B** déjà repéré en `1C:7D:82:06:2A:75`, puis **T900D** et **500B**) : elles apparaîtront automatiquement dans **Paramètres → Appareils et services**.
+## Installation
+
+### Via HACS / Marketplace
+1. Ouvrez **HACS / Marketplace → Dépôts personnalisés**.
+2. Ajoutez `https://github.com/cob94440/ha-domyos-ftms` (catégorie **Intégration**).
+3. Téléchargez **Domyos FTMS** et redémarrez Home Assistant.
+
+### Utilisation
+Allumez chaque équipement (**EB900B**, **T900D**, **500B**) : il sera détecté automatiquement dans **Paramètres → Appareils et services**.
